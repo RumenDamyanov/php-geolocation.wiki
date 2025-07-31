@@ -1335,7 +1335,7 @@ class ErrorHandlingBestPractices
 
 ---
 
-**Previous**: [Configuration Reference](config-reference) | **Next**: Return to [HOME](../)
+**Previous**: [Configuration Reference](config-reference) | **Next**: Return to [HOME](../wiki)
 
 ---
 

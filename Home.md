@@ -1,79 +1,62 @@
-# php-geolocation Wiki
+# 🌍 php-geolocation
 
-Welcome to the documentation for **php-geolocation**. The package requires PHP 8.3. It reads Cloudflare visitor headers and the user agent. It does not geocode, and it does not return a city, region, currency, or coordinates.
+Read a visitor's Cloudflare country header, language, and client hints from PHP 8.3 or newer.
 
-The public methods are `getCountryCode()`, `getIp()`, `getPreferredLanguage()`, `getAllLanguages()`, `getUserAgent()`, `getBrowser()`, `getOs()`, `getDeviceType()`, `getResolution()`, `getGeoInfo()`, `getLanguageForCountry()`, `shouldSetLanguage()`, `isLocalDevelopment()`, and `simulate()`. `getOs()` returns `Windows`, `Android`, `iOS`, `Mac OS`, or `Linux`.
+> The package does not geocode. It does not return a city, region, currency, or coordinates. `getOs()` returns `Windows`, `Android`, `iOS`, `Mac OS`, or `Linux`. Methods outside `getCountryCode()`, `getIp()`, `getPreferredLanguage()`, `getAllLanguages()`, `getUserAgent()`, `getBrowser()`, `getOs()`, `getDeviceType()`, `getResolution()`, `getGeoInfo()`, `getLanguageForCountry()`, `shouldSetLanguage()`, `isLocalDevelopment()`, and `simulate()` are application examples, not package methods.
 
-Longer pages show application code built around that API. A method that is not in the list above is application code, not a method of this package.
+## 📚 Documentation
 
-## 📚 Documentation Index
+### 🚀 Getting started
+- ⚡ **[Quick Start](quick-start)** — A country code in a few lines
+- 📦 **[Installation](installation)** — Composer setup
+- 🧩 **[Basic Usage](basic-usage)** — The everyday calls
 
-### Getting Started
-• [Quick Start Guide](quick-start) - Get up and running in minutes
-• [Installation & Setup](installation) - Detailed installation instructions and configuration
-• [Basic Usage Examples](basic-usage) - Simple examples to understand core functionality
+### 🔌 Frameworks
+- 🔺 **[Laravel](laravel-integration)** — Middleware and helpers
+- 🎼 **[Symfony](symfony-integration)** — Listeners and services
+- 🐘 **[Plain PHP](pure-php-integration)** — No framework required
+- 🔥 **[CodeIgniter](codeigniter-integration)** — Hooks and controllers
 
-### Framework Integration
-• [Laravel Integration](laravel-integration) - Complete examples with middleware, service providers, and helpers
-• [Symfony Integration](symfony-integration) - Event listeners, services, and bundle patterns
-• [Pure PHP Integration](pure-php-integration) - Framework-agnostic usage patterns for any PHP application
-• [CodeIgniter Integration](codeigniter-integration) - Hooks, controllers, and helper integration
+### ✨ Features
+- 🎭 **[Simulation](simulation)** — Fake a country without Cloudflare
+- 🌐 **[Languages](language-negotiation)** — Match a country to a site language
+- 💻 **[Client Detection](client-detection)** — Browser, OS, device, and resolution
+- ⚙️ **[Configuration](configuration)** — Mappings and options
+- 📘 **[Config Reference](config-reference)** — Every option
 
-### Advanced Features
-• [Local Development Simulation](simulation) - Testing without Cloudflare in development
-• [Language Negotiation](language-negotiation) - Advanced multi-language support
-• [Client Information Detection](client-detection) - Browser, OS, device, and resolution detection
-• [Custom Configuration](configuration) - Advanced configuration options and customization
+### 🚢 Production
+- ☁️ **[Cloudflare](cloudflare-setup)** — The headers this package reads
+- 🏭 **[Production](production)** — Running it on a live site
+- 🩺 **[Troubleshooting](troubleshooting)** — Missing headers and local requests
 
-### Deployment & Production
-• [Cloudflare Setup](cloudflare-setup) - Configuring Cloudflare for geolocation
-• [Production Best Practices](production) - Performance, security, and monitoring
-• [Troubleshooting](troubleshooting) - Common issues and solutions
+### 🎯 Patterns
+- 🌍 **[Multi-language Sites](multilang-websites)** — Pick a language for the visitor
+- 📰 **[Geo Content](geo-content)** — Show different content by country
+- 📊 **[Analytics](analytics)** — Record the country you already have
+- 🔌 **[API Patterns](api-patterns)** — Return visitor info from an endpoint
 
-### Use Cases & Patterns
-• [Multi-language Websites](multilang-websites) - Building international applications
-• [Geographic Content Delivery](geo-content) - Location-based content serving
-• [Analytics & Tracking](analytics) - User analytics and geographic insights
-• [API Development](api-patterns) - RESTful APIs with geolocation data
+### 📖 Reference
+- 📚 **[API Reference](api-reference)** — Classes and methods
+- ⚠️ **[Error Handling](error-handling)** — What to do when a header is missing
 
-### Reference
-• [API Reference](api-reference) - Complete class and method documentation
-• [Configuration Reference](config-reference) - All configuration options explained
-• [Error Handling](error-handling) - Comprehensive error handling patterns
+## 🚀 Common tasks
+- 🧩 [Add it to an existing PHP app](pure-php-integration#adding-to-existing-application)
+- 🎭 [Simulate a country](simulation#country-simulation)
+- 🌐 [Detect a preferred language](language-negotiation#browser-language-detection)
+- 💻 [Read client information](client-detection#full-client-info)
+- ☁️ [Cloudflare headers](cloudflare-setup#header-configuration)
+- 🔺 [Laravel middleware](laravel-integration#middleware-setup)
+- 🎼 [Symfony listener](symfony-integration#event-listeners)
+- 🔥 [CodeIgniter hooks](codeigniter-integration#hooks-setup)
 
-## 🚀 Quick Navigation
+## 🔗 Elsewhere
+- 💻 [Repository](https://github.com/RumenDamyanov/php-geolocation)
+- 📦 [Packagist](https://packagist.org/packages/rumenx/php-geolocation)
+- 🤝 [Contributing](https://github.com/RumenDamyanov/php-geolocation/blob/master/CONTRIBUTING.md)
+- 🔒 [Security](https://github.com/RumenDamyanov/php-geolocation/blob/master/SECURITY.md)
 
-### Common Tasks
-• [Add geolocation to existing PHP application](pure-php-integration#adding-to-existing-application)
-• [Simulate different countries in development](simulation#country-simulation)
-• [Detect user's preferred language](language-negotiation#browser-language-detection)
-• [Get comprehensive client information](client-detection#full-client-info)
-• [Set up Cloudflare headers](cloudflare-setup#header-configuration)
-
-### Framework-Specific Quick Links
-• [Laravel middleware setup](laravel-integration#middleware-setup)
-• [Symfony event listener integration](symfony-integration#event-listeners)
-• [CodeIgniter hooks configuration](codeigniter-integration#hooks-setup)
-• [Plain PHP custom middleware](pure-php-integration#custom-middleware)
-
-## 🔗 External Resources
-• [Main Repository](https://github.com/RumenDamyanov/php-geolocation) - Source code and issues
-• [Packagist Package](https://packagist.org/packages/rumenx/php-geolocation) - Official Composer package
-• [Contributing Guidelines](https://github.com/RumenDamyanov/php-geolocation/blob/master/CONTRIBUTING.md) - How to contribute
-• [Security Policy](https://github.com/RumenDamyanov/php-geolocation/blob/master/SECURITY.md) - Security guidelines
-
-## 💡 Tips for Success
-1. **Start Simple**: Begin with [basic usage examples](basic-usage) before exploring advanced features
-2. **Use Simulation**: Leverage [local development simulation](simulation) for testing without production setup
-3. **Follow Patterns**: Check framework-specific integration guides for best practices
-4. **Handle Errors**: Review [error handling patterns](error-handling) for robust applications
-5. **Optimize Performance**: See [production best practices](production) for scalable deployments
-
-## 📝 Contributing to the Wiki
-Found an error or want to add examples? Please see our [Contributing Guidelines](https://github.com/RumenDamyanov/php-geolocation/blob/master/CONTRIBUTING.md) for information on how to improve this documentation.
-
----
-
-**Last Updated**: July 2025
-**Package Version**: Compatible with php-geolocation v1.x
-**PHP Requirements**: PHP 8.3+
+## 💡 Where to go next
+1. Start with [basic usage](basic-usage).
+2. Fake a country with [simulation](simulation) when you are not behind Cloudflare.
+3. Read [error handling](error-handling) before you depend on a header being present.
+4. Use [production](production) when the site is live.

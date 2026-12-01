@@ -1,23 +1,41 @@
-[Home](Home)
+## 🌍 php-geolocation
 
-[Analytics](analytics)
-[Api Patterns](api-patterns)
-[Api Reference](api-reference)
-[Basic Usage](basic-usage)
-[Client Detection](client-detection)
-[Cloudflare Setup](cloudflare-setup)
-[Codeigniter Integration](codeigniter-integration)
-[Config Reference](config-reference)
-[Configuration](configuration)
-[Error Handling](error-handling)
-[Geo Content](geo-content)
-[Installation](installation)
-[Language Negotiation](language-negotiation)
-[Laravel Integration](laravel-integration)
-[Multilang Websites](multilang-websites)
-[Production](production)
-[Pure Php Integration](pure-php-integration)
-[Quick Start](quick-start)
-[Simulation](simulation)
-[Symfony Integration](symfony-integration)
-[Troubleshooting](troubleshooting)
+### 🚀 Getting started
+
+- 🏠 [Home](Home)
+- ⚡ [Quick Start](quick-start)
+- 📦 [Installation](installation)
+- 🧩 [Basic Usage](basic-usage)
+
+### 🔌 Frameworks
+
+- 🔺 [Laravel](laravel-integration)
+- 🎼 [Symfony](symfony-integration)
+- 🐘 [Plain PHP](pure-php-integration)
+- 🔥 [CodeIgniter](codeigniter-integration)
+
+### ✨ Features
+
+- 🎭 [Simulation](simulation)
+- 🌐 [Languages](language-negotiation)
+- 💻 [Client Detection](client-detection)
+- ⚙️ [Configuration](configuration)
+- 📘 [Config Reference](config-reference)
+
+### 🚢 Production
+
+- ☁️ [Cloudflare](cloudflare-setup)
+- 🏭 [Production](production)
+- 🩺 [Troubleshooting](troubleshooting)
+
+### 🎯 Patterns
+
+- 🌍 [Multi-language Sites](multilang-websites)
+- 📰 [Geo Content](geo-content)
+- 📊 [Analytics](analytics)
+- 🔌 [API Patterns](api-patterns)
+
+### 📖 Reference
+
+- 📚 [API Reference](api-reference)
+- ⚠️ [Error Handling](error-handling)

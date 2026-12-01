@@ -1,6 +1,10 @@
 # php-geolocation Wiki
 
-Welcome to the comprehensive documentation and examples for the **php-geolocation** package. This wiki provides detailed usage examples, advanced configurations, and best practices for integrating geolocation functionality into your PHP applications.
+Welcome to the documentation for **php-geolocation**. The package requires PHP 8.3. It reads Cloudflare visitor headers and the user agent. It does not geocode, and it does not return a city, region, currency, or coordinates.
+
+The public methods are `getCountryCode()`, `getIp()`, `getPreferredLanguage()`, `getAllLanguages()`, `getUserAgent()`, `getBrowser()`, `getOs()`, `getDeviceType()`, `getResolution()`, `getGeoInfo()`, `getLanguageForCountry()`, `shouldSetLanguage()`, `isLocalDevelopment()`, and `simulate()`. `getOs()` returns `Windows`, `Android`, `iOS`, `Mac OS`, or `Linux`.
+
+Longer pages show application code built around that API. A method that is not in the list above is application code, not a method of this package.
 
 ## 📚 Documentation Index
 
@@ -59,11 +63,11 @@ Welcome to the comprehensive documentation and examples for the **php-geolocatio
 • [Security Policy](https://github.com/RumenDamyanov/php-geolocation/blob/master/SECURITY.md) - Security guidelines
 
 ## 💡 Tips for Success
-1. **Start Simple**: Begin with [basic usage examples](basic-usage.md) before exploring advanced features
-2. **Use Simulation**: Leverage [local development simulation](simulation.md) for testing without production setup
+1. **Start Simple**: Begin with [basic usage examples](basic-usage) before exploring advanced features
+2. **Use Simulation**: Leverage [local development simulation](simulation) for testing without production setup
 3. **Follow Patterns**: Check framework-specific integration guides for best practices
-4. **Handle Errors**: Review [error handling patterns](error-handling.md) for robust applications
-5. **Optimize Performance**: See [production best practices](production.md) for scalable deployments
+4. **Handle Errors**: Review [error handling patterns](error-handling) for robust applications
+5. **Optimize Performance**: See [production best practices](production) for scalable deployments
 
 ## 📝 Contributing to the Wiki
 Found an error or want to add examples? Please see our [Contributing Guidelines](https://github.com/RumenDamyanov/php-geolocation/blob/master/CONTRIBUTING.md) for information on how to improve this documentation.
@@ -73,4 +77,3 @@ Found an error or want to add examples? Please see our [Contributing Guidelines]
 **Last Updated**: July 2025
 **Package Version**: Compatible with php-geolocation v1.x
 **PHP Requirements**: PHP 8.3+
-

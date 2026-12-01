@@ -1193,76 +1193,9 @@ echo "Welcome visitor from " . $wp_geo['country'];
 
 ### Drupal Integration
 
-```php
-<?php
-// sites/all/modules/custom/geolocation_integration/geolocation_integration.module
+There is no Drupal module. Call `new \Rumenx\Geolocation\Geolocation()` from current Drupal code and read `getCountryCode()`, `getPreferredLanguage()`, and `getGeoInfo()`.
 
-/**
- * Implements hook_init().
- */
-function geolocation_integration_init() {
-    // Load composer autoloader
-    if (file_exists(DRUPAL_ROOT . '/vendor/autoload.php')) {
-        require_once DRUPAL_ROOT . '/vendor/autoload.php';
-
-        if (class_exists('Rumenx\Geolocation\Geolocation')) {
-            $geo = new Rumenx\Geolocation\Geolocation();
-
-            // Store in Drupal globals
-            $GLOBALS['drupal_geo'] = [
-                'country' => $geo->getCountryCode(),
-                'language' => $geo->getLanguage(),
-                'city' => $geo->getCity(),
-                'region' => $geo->getRegion()
-            ];
-
-            // Add CSS classes to body
-            drupal_add_css('.country-' . strtolower($geo->getCountryCode()) . ' { }', 'inline');
-        }
-    }
-}
-
-/**
- * Implements hook_preprocess_html().
- */
-function geolocation_integration_preprocess_html(&$variables) {
-    if (isset($GLOBALS['drupal_geo'])) {
-        $geo = $GLOBALS['drupal_geo'];
-
-        $variables['classes_array'][] = 'country-' . strtolower($geo['country']);
-        $variables['classes_array'][] = 'language-' . $geo['language'];
-
-        // Add geo data to JavaScript
-        drupal_add_js(['geoData' => $geo], 'setting');
-    }
-}
-
-/**
- * Get geolocation data for use in templates
- */
-function geolocation_integration_get_geo_data() {
-    return $GLOBALS['drupal_geo'] ?? null;
-}
-
-/**
- * Theme function for displaying geo info
- */
-function theme_geolocation_info($variables) {
-    $geo = geolocation_integration_get_geo_data();
-    if (!$geo) return '';
-
-    $output = '<div class="geolocation-info">';
-    $output .= '<span class="country">' . $geo['country'] . '</span>';
-    $output .= '<span class="city">' . $geo['city'] . '</span>';
-    $output .= '</div>';
-
-    return $output;
-}
-
-// Usage in Drupal templates:
-// $geo = geolocation_integration_get_geo_data();
-// echo theme('geolocation_info');
-```
+`getLanguage()`, `getCity()`, and `getRegion()` are not package methods. `drupal_add_css()` and `drupal_add_js()` were Drupal 7 APIs and are not part of this package.
 
 ## Microservice Patterns
 

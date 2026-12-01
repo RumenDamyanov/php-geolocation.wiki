@@ -102,7 +102,7 @@ if ($geo->isLocalDevelopment()) {
 
 ### Production Environment
 
-For production, you need Cloudflare configured. See the [Cloudflare Setup Guide](cloudflare-setup.md) for detailed instructions.
+For production, you need Cloudflare configured. See the [Cloudflare Setup Guide](cloudflare-setup) for detailed instructions.
 
 ## Framework-Specific Setup
 

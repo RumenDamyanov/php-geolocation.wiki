@@ -175,7 +175,7 @@ class GeolocationDiagnostics
         $this->results['environment'] = [
             'status' => $phpVersionOk ? 'OK' : 'ERROR',
             'details' => $environment,
-            'message' => $phpVersionOk ? 'Environment compatible' : 'PHP 8.0+ required'
+            'message' => $phpVersionOk ? 'Environment compatible' : 'PHP 8.3+ required'
         ];
     }
 

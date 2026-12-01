@@ -22,7 +22,7 @@ The main class for detecting and handling geolocation data.
 public function __construct(
     array $server = [],
     array $countryToLanguage = [],
-    string $languageCookieName = 'language'
+    string $languageCookieName = 'lang'
 )
 ```
 
@@ -50,7 +50,7 @@ $geo = new Geolocation($_SERVER, $countryMapping, 'user_lang');
 public static function simulate(
     string $country,
     array $countryToLanguage = [],
-    string $languageCookieName = 'language',
+    string $languageCookieName = 'lang',
     array $options = []
 ): self
 ```
@@ -209,16 +209,17 @@ Detects operating system from User-Agent header.
 **Returns:** Operating system name or `null`
 
 **Possible Values:**
-- "Windows 10", "Windows 11", "Windows 7"
-- "macOS", "Mac OS X"
-- "Linux", "Ubuntu", "CentOS"
-- "Android", "iOS"
-- "Chrome OS"
+- `Windows`
+- `Android`
+- `iOS`
+- `Mac OS`
+- `Linux`
+- `null` when the user agent is missing or unrecognized
 
 **Example:**
 ```php
 $os = $geo->getOs();
-// Returns: "Windows 10", "macOS", "Linux", etc.
+// Returns: "Windows", "Mac OS", "Linux", or null
 ```
 
 #### getDeviceType()
@@ -341,7 +342,7 @@ $basicInfo = $geo->getGeoInfo(['country_code', 'preferred_language']);
     'preferred_language' => 'de-DE',
     'all_languages' => ['de-DE', 'de', 'en'],
     'browser' => ['browser' => 'Chrome', 'version' => '91.0'],
-    'os' => 'Windows 10',
+    'os' => 'Windows',
     'device' => 'desktop',
     'resolution' => ['width' => 1920, 'height' => 1080]
 ]

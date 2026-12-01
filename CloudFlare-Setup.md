@@ -986,4 +986,3 @@ echo "Top countries: " . json_encode(array_slice($stats['countries'], 0, 5, true
 ---
 
 **Previous**: [CodeIgniter Integration](codeigniter-integration) | **Next**: [Production Best Practices](production)
-

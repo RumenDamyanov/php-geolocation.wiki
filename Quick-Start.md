@@ -41,7 +41,7 @@ print_r($info);
 //     'preferred_language' => 'en-US',
 //     'all_languages' => ['en-US', 'en'],
 //     'browser' => ['browser' => 'Chrome', 'version' => '91.0'],
-//     'os' => 'Windows 10',
+//     'os' => 'Windows',
 //     'device' => 'desktop',
 //     'resolution' => ['width' => 1920, 'height' => 1080]
 // ]
